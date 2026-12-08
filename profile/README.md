@@ -7,4 +7,4 @@ Every new video ships its code here, MIT licensed.
 
 | Repo | Video |
 | --- | --- |
-| [golang-gin-best-practices](https://github.com/Elite-Dev-News/golang-gin-best-practices) | Golang Gin Tutorial: Production REST API Best Practices |
+| [golang-gin-best-practices](https://github.com/Elite-Dev-News/golang-gin-best-practices) | [Golang Gin Tutorial: Production REST API Best Practices](https://youtu.be/u1UZHphFS50) |
