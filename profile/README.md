@@ -8,3 +8,9 @@ Every new video ships its code here, MIT licensed.
 | Repo | Video |
 | --- | --- |
 | [golang-gin-best-practices](https://github.com/Elite-Dev-News/golang-gin-best-practices) | [Golang Gin Tutorial: Production REST API Best Practices](https://youtu.be/u1UZHphFS50) |
+
+## Databases
+
+| Repo | Video |
+| --- | --- |
+| [turso-database-tutorial](https://github.com/Elite-Dev-News/turso-database-tutorial) | [Turso Database Tutorial: SQLite + libSQL for Beginners (TypeScript)](https://youtu.be/cdNMRVWJajI) |
