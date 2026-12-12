@@ -10,6 +10,7 @@ Every new video ships its code here, MIT licensed.
 | [golang-gin-best-practices](https://github.com/Elite-Dev-News/golang-gin-best-practices) | [Golang Gin Tutorial: Production REST API Best Practices](https://youtu.be/u1UZHphFS50) |
 | [golang-postgresql-best-practices](https://github.com/Elite-Dev-News/golang-postgresql-best-practices) | [Golang PostgreSQL Best Practices: pgx, Migrations, Testcontainers](https://youtu.be/GV8PotPOS0g) |
 | [rust-axum-postgres-sqlx-best-practices](https://github.com/Elite-Dev-News/rust-axum-postgres-sqlx-best-practices) | [Rust Axum Postgres with SQLx: Production Best Practices](https://youtu.be/op7CrrNVRdU) |
+| [drizzle-orm-postgresql-best-practices](https://github.com/Elite-Dev-News/drizzle-orm-postgresql-best-practices) | [Drizzle ORM Postgres Best Practices: Migrations, Transactions, Tests](https://youtu.be/bb5r5a9LCak) |
 
 ## Databases
 
