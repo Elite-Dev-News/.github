@@ -17,3 +17,9 @@ Every new video ships its code here, MIT licensed.
 | Repo | Video |
 | --- | --- |
 | [turso-database-tutorial](https://github.com/Elite-Dev-News/turso-database-tutorial) | [Turso Database Tutorial: SQLite + libSQL for Beginners (TypeScript)](https://youtu.be/cdNMRVWJajI) |
+
+## Web Frameworks
+
+| Repo | Video |
+| --- | --- |
+| [sveltekit-better-auth-tutorial](https://github.com/Elite-Dev-News/sveltekit-better-auth-tutorial) | [SvelteKit Better Auth Tutorial – Login, Sessions & Protected Routes](https://youtu.be/0VVTDnNlhlk) |
