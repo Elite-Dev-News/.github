@@ -24,3 +24,9 @@ Every new video ships its code here, MIT licensed.
 | Repo | Video |
 | --- | --- |
 | [sveltekit-better-auth-tutorial](https://github.com/Elite-Dev-News/sveltekit-better-auth-tutorial) | [SvelteKit Better Auth Tutorial – Login, Sessions & Protected Routes](https://youtu.be/0VVTDnNlhlk) |
+
+## Infrastructure & Virtualization
+
+| Repo | Video |
+| --- | --- |
+| [firecracker-microvm-tutorial](https://github.com/Elite-Dev-News/firecracker-microvm-tutorial) | [Firecracker MicroVM Tutorial for Beginners – Boot a VM in 1 Second](https://youtu.be/wUgx6TyzV6w) |
