@@ -12,6 +12,7 @@ Every new video ships its code here, MIT licensed.
 | [rust-axum-postgres-sqlx-best-practices](https://github.com/Elite-Dev-News/rust-axum-postgres-sqlx-best-practices) | [Rust Axum Postgres with SQLx: Production Best Practices](https://youtu.be/op7CrrNVRdU) |
 | [drizzle-orm-postgresql-best-practices](https://github.com/Elite-Dev-News/drizzle-orm-postgresql-best-practices) | [Drizzle ORM Postgres Best Practices: Migrations, Transactions, Tests](https://youtu.be/bb5r5a9LCak) |
 | [fastapi-postgresql-best-practices](https://github.com/Elite-Dev-News/fastapi-postgresql-best-practices) | [FastAPI PostgreSQL Best Practices: Async SQLAlchemy, Alembic, Tests](https://youtu.be/4Oi-gl0qjKM) |
+| [golang-redis-best-practices](https://github.com/Elite-Dev-News/golang-redis-best-practices) | [Golang Redis Best Practices: Caching, Rate Limiting, Testcontainers](https://youtu.be/GIC7kFTrbek) |
 
 ## Databases
 
