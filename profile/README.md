@@ -31,3 +31,9 @@ Every new video ships its code here, MIT licensed.
 | Repo | Video |
 | --- | --- |
 | [firecracker-microvm-tutorial](https://github.com/Elite-Dev-News/firecracker-microvm-tutorial) | [Firecracker MicroVM Tutorial for Beginners – Boot a VM in 1 Second](https://youtu.be/wUgx6TyzV6w) |
+
+## Workflows & Distributed Systems
+
+| Repo | Video |
+| --- | --- |
+| [temporal-go-saga-versioning](https://github.com/Elite-Dev-News/temporal-go-saga-versioning) | [Temporal Go Tutorial Part 2: Saga Pattern, Updates and Workflow Versioning](https://youtu.be/_ITlZuZ5Tws) |
