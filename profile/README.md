@@ -37,3 +37,9 @@ Every new video ships its code here, MIT licensed.
 | Repo | Video |
 | --- | --- |
 | [temporal-go-saga-versioning](https://github.com/Elite-Dev-News/temporal-go-saga-versioning) | [Temporal Go Tutorial Part 2: Saga Pattern, Updates and Workflow Versioning](https://youtu.be/_ITlZuZ5Tws) |
+
+## Framework in Chapters
+
+| Repo | Videos |
+| --- | --- |
+| [flask-course](https://github.com/Elite-Dev-News/flask-course) | [Flask Full Course – Step by Step](https://www.youtube.com/playlist?list=PLNNZ7CxSH4oU) — a git tag per part, starting with [Part 1: Hello Flask](https://youtu.be/ZDGvTaI3eOg) |
