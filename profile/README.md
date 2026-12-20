@@ -14,6 +14,7 @@ Every new video ships its code here, MIT licensed.
 | [fastapi-postgresql-best-practices](https://github.com/Elite-Dev-News/fastapi-postgresql-best-practices) | [FastAPI PostgreSQL Best Practices: Async SQLAlchemy, Alembic, Tests](https://youtu.be/4Oi-gl0qjKM) |
 | [golang-redis-best-practices](https://github.com/Elite-Dev-News/golang-redis-best-practices) | [Golang Redis Best Practices: Caching, Rate Limiting, Testcontainers](https://youtu.be/GIC7kFTrbek) |
 | [fastify-postgresql-best-practices](https://github.com/Elite-Dev-News/fastify-postgresql-best-practices) | [Fastify PostgreSQL Best Practices: Pool, Transactions, Migrations, Tests](https://youtu.be/XgqQ0ekisp8) |
+| [elysia-postgresql-bun-sql-best-practices](https://github.com/Elite-Dev-News/elysia-postgresql-bun-sql-best-practices) | [ElysiaJS PostgreSQL Best Practices with Bun SQL: Transactions, Errors, Pools, Tests](https://youtu.be/XkECRiFU98Q) |
 
 ## Databases
 
