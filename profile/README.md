@@ -35,6 +35,12 @@ Every new video ships its code here, MIT licensed.
 | --- | --- |
 | [firecracker-microvm-tutorial](https://github.com/Elite-Dev-News/firecracker-microvm-tutorial) | [Firecracker MicroVM Tutorial for Beginners – Boot a VM in 1 Second](https://youtu.be/wUgx6TyzV6w) |
 
+## Security & Static Analysis
+
+| Repo | Video |
+| --- | --- |
+| [semgrep-custom-rules-tutorial](https://github.com/Elite-Dev-News/semgrep-custom-rules-tutorial) | [Semgrep Tutorial: Write Custom Rules That Catch Real Bugs (2026)](https://youtu.be/IUitZEcvL2k) |
+
 ## Workflows & Distributed Systems
 
 | Repo | Video |
