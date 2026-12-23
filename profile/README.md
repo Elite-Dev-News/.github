@@ -30,6 +30,12 @@ Every new video ships its code here, MIT licensed.
 | --- | --- |
 | [sveltekit-better-auth-tutorial](https://github.com/Elite-Dev-News/sveltekit-better-auth-tutorial) | [SvelteKit Better Auth Tutorial – Login, Sessions & Protected Routes](https://youtu.be/0VVTDnNlhlk) |
 
+## JavaScript Runtimes
+
+| Repo | Video |
+| --- | --- |
+| [bun-tutorial-for-beginners](https://github.com/Elite-Dev-News/bun-tutorial-for-beginners) | [Bun 1.5 Tutorial for Beginners: JavaScript Runtime from Zero to One Binary](https://youtu.be/-tFrnKABVGA) |
+
 ## Infrastructure & Virtualization
 
 | Repo | Video |
