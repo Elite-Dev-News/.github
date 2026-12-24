@@ -29,6 +29,7 @@ Every new video ships its code here, MIT licensed.
 | Repo | Video |
 | --- | --- |
 | [sveltekit-better-auth-tutorial](https://github.com/Elite-Dev-News/sveltekit-better-auth-tutorial) | [SvelteKit Better Auth Tutorial – Login, Sessions & Protected Routes](https://youtu.be/0VVTDnNlhlk) |
+| [sveltekit-postgresql-best-practices](https://github.com/Elite-Dev-News/sveltekit-postgresql-best-practices) | [SvelteKit PostgreSQL Best Practices: Drizzle, Env, Pools, Migrations, Tests](https://youtu.be/bpCj9K0xffI) |
 
 ## JavaScript Runtimes
 
