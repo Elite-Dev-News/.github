@@ -37,6 +37,12 @@ Every new video ships its code here, MIT licensed.
 | --- | --- |
 | [bun-tutorial-for-beginners](https://github.com/Elite-Dev-News/bun-tutorial-for-beginners) | [Bun 1.5 Tutorial for Beginners: JavaScript Runtime from Zero to One Binary](https://youtu.be/-tFrnKABVGA) |
 
+## Systems Programming
+
+| Repo | Video |
+| --- | --- |
+| [zig-tutorial-for-beginners](https://github.com/Elite-Dev-News/zig-tutorial-for-beginners) | [Zig Tutorial for Beginners: Learn Zig 0.17 from Zero by Building a CLI](https://youtu.be/mEMR9tB_-LQ) |
+
 ## Infrastructure & Virtualization
 
 | Repo | Video |
