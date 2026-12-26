@@ -16,6 +16,7 @@ Every new video ships its code here, MIT licensed.
 | [fastify-postgresql-best-practices](https://github.com/Elite-Dev-News/fastify-postgresql-best-practices) | [Fastify PostgreSQL Best Practices: Pool, Transactions, Migrations, Tests](https://youtu.be/XgqQ0ekisp8) |
 | [elysia-postgresql-bun-sql-best-practices](https://github.com/Elite-Dev-News/elysia-postgresql-bun-sql-best-practices) | [ElysiaJS PostgreSQL Best Practices with Bun SQL: Transactions, Errors, Pools, Tests](https://youtu.be/XkECRiFU98Q) |
 | [golang-sqlite-best-practices](https://github.com/Elite-Dev-News/golang-sqlite-best-practices) | [Golang SQLite Best Practices: database is locked, WAL, Pools, Migrations, Backups](https://youtu.be/z_NBcTnHOk4) |
+| [fastapi-temporal-best-practices](https://github.com/Elite-Dev-News/fastapi-temporal-best-practices) | [FastAPI Temporal Best Practices: Background Jobs That Survive Crashes (Python)](https://youtu.be/K3Pmd5AxQJA) |
 
 ## Databases
 
