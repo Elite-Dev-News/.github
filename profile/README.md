@@ -49,6 +49,7 @@ Every new video ships its code here, MIT licensed.
 | Repo | Video |
 | --- | --- |
 | [firecracker-microvm-tutorial](https://github.com/Elite-Dev-News/firecracker-microvm-tutorial) | [Firecracker MicroVM Tutorial for Beginners – Boot a VM in 1 Second](https://youtu.be/wUgx6TyzV6w) |
+| [podman-tutorial-for-beginners](https://github.com/Elite-Dev-News/podman-tutorial-for-beginners) | [Podman Tutorial for Beginners: Containers, Pods and Quadlet (Podman 6)](https://youtu.be/77T0Y1OuiJI) |
 
 ## Security & Static Analysis
 
