@@ -25,6 +25,7 @@ Every new video ships its code here, MIT licensed.
 | --- | --- |
 | [turso-database-tutorial](https://github.com/Elite-Dev-News/turso-database-tutorial) | [Turso Database Tutorial: SQLite + libSQL for Beginners (TypeScript)](https://youtu.be/cdNMRVWJajI) |
 | [duckdb-postgresql-tutorial](https://github.com/Elite-Dev-News/duckdb-postgresql-tutorial) | [DuckDB PostgreSQL Tutorial: Fast Analytics on Your Postgres Data (2026)](https://youtu.be/guHAYD4C6nE) |
+| [polars-tutorial-for-beginners](https://github.com/Elite-Dev-News/polars-tutorial-for-beginners) | [Polars Tutorial for Beginners: Python DataFrames from Zero (Polars 2)](https://youtu.be/6Xr8kRYJksY) |
 
 ## Web Frameworks
 
