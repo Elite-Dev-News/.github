@@ -18,6 +18,7 @@ Every new video ships its code here, MIT licensed.
 | [golang-sqlite-best-practices](https://github.com/Elite-Dev-News/golang-sqlite-best-practices) | [Golang SQLite Best Practices: database is locked, WAL, Pools, Migrations, Backups](https://youtu.be/z_NBcTnHOk4) |
 | [golang-kafka-best-practices](https://github.com/Elite-Dev-News/golang-kafka-best-practices) | [Golang Kafka Best Practices: Dead Letter Queue, Graceful Shutdown, No Duplicates](https://youtu.be/fFJjQOHa4hE) |
 | [fastapi-temporal-best-practices](https://github.com/Elite-Dev-News/fastapi-temporal-best-practices) | [FastAPI Temporal Best Practices: Background Jobs That Survive Crashes (Python)](https://youtu.be/K3Pmd5AxQJA) |
+| [flask-postgresql-best-practices](https://github.com/Elite-Dev-News/flask-postgresql-best-practices) | [Flask PostgreSQL Best Practices: Gunicorn, Connection Pools, Timeouts and Tests](https://youtu.be/yHtz863rG_M) |
 
 ## Databases
 
