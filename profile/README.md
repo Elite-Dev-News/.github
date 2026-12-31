@@ -46,6 +46,7 @@ Every new video ships its code here, MIT licensed.
 | Repo | Video |
 | --- | --- |
 | [zig-tutorial-for-beginners](https://github.com/Elite-Dev-News/zig-tutorial-for-beginners) | [Zig Tutorial for Beginners: Learn Zig 0.17 from Zero by Building a CLI](https://youtu.be/mEMR9tB_-LQ) |
+| [golang-tutorial-for-beginners](https://github.com/Elite-Dev-News/golang-tutorial-for-beginners) | [Golang Tutorial for Beginners: Learn Go 1.27 from Zero by Building a CLI](https://youtu.be/hZAPbq9zLMM) |
 
 ## Infrastructure & Virtualization
 
