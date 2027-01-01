@@ -19,6 +19,7 @@ Every new video ships its code here, MIT licensed.
 | [golang-kafka-best-practices](https://github.com/Elite-Dev-News/golang-kafka-best-practices) | [Golang Kafka Best Practices: Dead Letter Queue, Graceful Shutdown, No Duplicates](https://youtu.be/fFJjQOHa4hE) |
 | [fastapi-temporal-best-practices](https://github.com/Elite-Dev-News/fastapi-temporal-best-practices) | [FastAPI Temporal Best Practices: Background Jobs That Survive Crashes (Python)](https://youtu.be/K3Pmd5AxQJA) |
 | [flask-postgresql-best-practices](https://github.com/Elite-Dev-News/flask-postgresql-best-practices) | [Flask PostgreSQL Best Practices: Gunicorn, Connection Pools, Timeouts and Tests](https://youtu.be/yHtz863rG_M) |
+| [golang-docker-best-practices](https://github.com/Elite-Dev-News/golang-docker-best-practices) | [Golang Docker Best Practices: Multi-Stage Builds, Distroless, CGO and Graceful Shutdown](https://youtu.be/FK8bt6GmfkE) |
 
 ## Databases
 
